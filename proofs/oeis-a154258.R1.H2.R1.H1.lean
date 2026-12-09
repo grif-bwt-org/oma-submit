@@ -9,153 +9,153 @@ theorem OMA.solution : OMA.R_oeis_a154258_R1_H2_R1.H1 := by
   unfold OMA.R_oeis_a154258_R1_H2_R1.H1
   intro n h1 h2 _
   interval_cases n
-  · exact ⟨131, 2, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨131, 3, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨293, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨239, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨293, 4, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨241, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨281, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨281, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨307, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨307, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨307, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨307, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨311, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨311, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨313, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨311, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨307, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨313, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨317, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨317, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨311, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨317, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨313, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨313, 3, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨313, 4, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨317, 5, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨317, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨263, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨317, 4, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨263, 4, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨317, 5, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨263, 5, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨331, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨269, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨331, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨331, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨311, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨311, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨337, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨337, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨331, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨337, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨317, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨317, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨317, 4, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨281, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨337, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨283, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨347, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨347, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨349, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨347, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨349, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨349, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨353, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨353, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨347, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨353, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨349, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨349, 3, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨359, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨359, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨353, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨359, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨353, 4, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨359, 4, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨197, 2, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨197, 3, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨367, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨367, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨367, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨367, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨347, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨347, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨373, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨311, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨367, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨373, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨353, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨353, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨379, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨317, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨373, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨379, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨383, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨383, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨383, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨383, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨379, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨379, 3, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨389, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨389, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨383, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨389, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨383, 4, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨331, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨227, 2, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨227, 3, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨397, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨397, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨397, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨397, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨401, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨401, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨379, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨401, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨397, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨397, 3, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨383, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨383, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨409, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨347, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨409, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨409, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨389, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨389, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨389, 4, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨353, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨409, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨409, 3, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨419, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨419, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨421, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨419, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨421, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨421, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨401, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨401, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨419, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨419, 3, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨421, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨367, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨431, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨431, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨433, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨431, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨433, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨433, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨269, 2, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨269, 3, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨439, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨439, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨433, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨439, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨443, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨443, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨421, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨443, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨439, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
-  · exact ⟨439, 3, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, by decide⟩
+  · exact ⟨131, 2, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨131, 3, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨293, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨239, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨293, 4, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨241, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨281, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨281, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨307, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨307, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨307, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨307, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨311, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨311, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨313, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨311, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨307, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨313, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨317, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨317, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨311, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨317, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨313, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨313, 3, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨313, 4, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨317, 5, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨317, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨263, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨317, 4, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨263, 4, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨317, 5, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨263, 5, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨331, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨269, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨331, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨331, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨311, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨311, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨337, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨337, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨331, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨337, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨317, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨317, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨317, 4, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨281, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨337, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨283, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨347, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨347, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨349, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨347, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨349, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨349, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨353, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨353, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨347, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨353, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨349, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨349, 3, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨359, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨359, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨353, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨359, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨353, 4, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨359, 4, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨197, 2, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨197, 3, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨367, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨367, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨367, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨367, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨347, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨347, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨373, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨311, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨367, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨373, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨353, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨353, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨379, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨317, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨373, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨379, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨383, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨383, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨383, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨383, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨379, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨379, 3, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨389, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨389, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨383, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨389, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨383, 4, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨331, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨227, 2, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨227, 3, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨397, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨397, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨397, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨397, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨401, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨401, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨379, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨401, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨397, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨397, 3, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨383, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨383, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨409, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨347, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨409, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨409, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨389, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨389, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨389, 4, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨353, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨409, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨409, 3, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨419, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨419, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨421, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨419, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨421, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨421, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨401, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨401, 3, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨419, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨419, 3, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨421, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨367, 2, 6, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨431, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨431, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨433, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨431, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨433, 4, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨433, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨269, 2, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨269, 3, 7, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨439, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨439, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨433, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨439, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨443, 2, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨443, 3, 2, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨421, 2, 5, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨443, 2, 3, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨439, 2, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩
+  · exact ⟨439, 3, 4, by norm_num, by decide, by norm_num, by norm_num, by decide, rfl⟩

@@ -3,317 +3,317 @@ import Mathlib.Tactic
 
 private lemma part1 (n : ℕ) (h1 : 2 ≤ n) (h2 : n ≤ 60) : ∃ p : ℕ, p.Prime ∧ p < 2 * n ∧ ∃ k : ℕ, 0 < k ∧ 2 * n - p = ∑ d ∈ k.divisors, d := by
   interval_cases n
-  · exact ⟨3, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨5, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨7, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨7, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨11, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨13, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨13, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨17, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨19, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨19, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨23, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨23, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨13, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨29, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨31, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨31, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨29, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨37, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨37, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨41, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨43, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨43, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨47, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨47, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨37, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨53, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨53, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨43, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨59, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨61, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨61, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨59, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨67, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨67, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨71, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨73, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨73, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨71, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨79, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨79, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨83, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨83, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨73, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨89, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨89, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨79, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨89, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨97, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨97, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨101, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨103, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨103, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨107, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨109, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨109, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨113, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨113, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨103, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨113, by norm_num, by omega, 4, by omega, by decide⟩
+  · exact ⟨3, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨5, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨7, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨7, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨11, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨13, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨13, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨17, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨19, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨19, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨23, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨23, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨13, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨29, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨31, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨31, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨29, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨37, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨37, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨41, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨43, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨43, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨47, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨47, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨37, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨53, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨53, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨43, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨59, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨61, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨61, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨59, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨67, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨67, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨71, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨73, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨73, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨71, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨79, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨79, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨83, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨83, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨73, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨89, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨89, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨79, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨89, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨97, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨97, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨101, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨103, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨103, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨107, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨109, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨109, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨113, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨113, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨103, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨113, by norm_num, by omega, 4, by omega, rfl⟩
 
 private lemma part2 (n : ℕ) (h1 : 61 ≤ n) (h2 : n ≤ 120) : ∃ p : ℕ, p.Prime ∧ p < 2 * n ∧ ∃ k : ℕ, 0 < k ∧ 2 * n - p = ∑ d ∈ k.divisors, d := by
   interval_cases n
-  · exact ⟨109, by norm_num, by omega, 9, by omega, by decide⟩
-  · exact ⟨109, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨113, by norm_num, by omega, 9, by omega, by decide⟩
-  · exact ⟨127, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨127, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨131, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨131, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨97, by norm_num, by omega, 18, by omega, by decide⟩
-  · exact ⟨137, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨139, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨139, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨137, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨139, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨109, by norm_num, by omega, 18, by omega, by decide⟩
-  · exact ⟨149, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨151, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨151, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨149, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨157, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨157, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨149, by norm_num, by omega, 9, by omega, by decide⟩
-  · exact ⟨163, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨163, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨167, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨167, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨157, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨173, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨173, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨163, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨179, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨181, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨181, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨179, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨181, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨151, by norm_num, by omega, 18, by omega, by decide⟩
-  · exact ⟨191, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨193, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨193, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨197, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨199, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨199, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨197, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨199, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨193, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨197, by norm_num, by omega, 9, by omega, by decide⟩
-  · exact ⟨211, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨211, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨89, by norm_num, by omega, 64, by omega, by decide⟩
-  · exact ⟨211, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨181, by norm_num, by omega, 18, by omega, by decide⟩
-  · exact ⟨191, by norm_num, by omega, 16, by omega, by decide⟩
-  · exact ⟨223, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨223, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨227, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨229, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨229, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨233, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨233, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨223, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨239, by norm_num, by omega, 1, by omega, by decide⟩
+  · exact ⟨109, by norm_num, by omega, 9, by omega, rfl⟩
+  · exact ⟨109, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨113, by norm_num, by omega, 9, by omega, rfl⟩
+  · exact ⟨127, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨127, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨131, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨131, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨97, by norm_num, by omega, 18, by omega, rfl⟩
+  · exact ⟨137, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨139, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨139, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨137, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨139, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨109, by norm_num, by omega, 18, by omega, rfl⟩
+  · exact ⟨149, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨151, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨151, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨149, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨157, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨157, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨149, by norm_num, by omega, 9, by omega, rfl⟩
+  · exact ⟨163, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨163, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨167, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨167, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨157, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨173, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨173, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨163, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨179, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨181, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨181, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨179, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨181, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨151, by norm_num, by omega, 18, by omega, rfl⟩
+  · exact ⟨191, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨193, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨193, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨197, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨199, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨199, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨197, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨199, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨193, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨197, by norm_num, by omega, 9, by omega, rfl⟩
+  · exact ⟨211, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨211, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨89, by norm_num, by omega, 64, by omega, rfl⟩
+  · exact ⟨211, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨181, by norm_num, by omega, 18, by omega, rfl⟩
+  · exact ⟨191, by norm_num, by omega, 16, by omega, rfl⟩
+  · exact ⟨223, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨223, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨227, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨229, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨229, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨233, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨233, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨223, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨239, by norm_num, by omega, 1, by omega, rfl⟩
 
 private lemma part3 (n : ℕ) (h1 : 121 ≤ n) (h2 : n ≤ 180) : ∃ p : ℕ, p.Prime ∧ p < 2 * n ∧ ∃ k : ℕ, 0 < k ∧ 2 * n - p = ∑ d ∈ k.divisors, d := by
   interval_cases n
-  · exact ⟨241, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨241, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨239, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨241, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨211, by norm_num, by omega, 18, by omega, by decide⟩
-  · exact ⟨251, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨251, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨241, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨257, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨257, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨223, by norm_num, by omega, 18, by omega, by decide⟩
-  · exact ⟨263, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨263, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨229, by norm_num, by omega, 18, by omega, by decide⟩
-  · exact ⟨269, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨271, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨271, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨269, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨277, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨277, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨281, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨283, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨283, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨281, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨283, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨277, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨293, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨293, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨283, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨293, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨271, by norm_num, by omega, 16, by omega, by decide⟩
-  · exact ⟨241, by norm_num, by omega, 32, by omega, by decide⟩
-  · exact ⟨293, by norm_num, by omega, 9, by omega, by decide⟩
-  · exact ⟨307, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨307, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨311, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨313, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨313, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨317, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨317, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨307, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨317, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨313, by norm_num, by omega, 9, by omega, by decide⟩
-  · exact ⟨313, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨317, by norm_num, by omega, 9, by omega, by decide⟩
-  · exact ⟨331, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨331, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨29, by norm_num, by omega, 289, by omega, by decide⟩
-  · exact ⟨337, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨337, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨311, by norm_num, by omega, 16, by omega, by decide⟩
-  · exact ⟨337, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨331, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨347, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨349, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨349, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨353, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨353, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨163, by norm_num, by omega, 72, by omega, by decide⟩
-  · exact ⟨359, by norm_num, by omega, 1, by omega, by decide⟩
+  · exact ⟨241, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨241, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨239, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨241, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨211, by norm_num, by omega, 18, by omega, rfl⟩
+  · exact ⟨251, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨251, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨241, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨257, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨257, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨223, by norm_num, by omega, 18, by omega, rfl⟩
+  · exact ⟨263, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨263, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨229, by norm_num, by omega, 18, by omega, rfl⟩
+  · exact ⟨269, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨271, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨271, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨269, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨277, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨277, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨281, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨283, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨283, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨281, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨283, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨277, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨293, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨293, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨283, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨293, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨271, by norm_num, by omega, 16, by omega, rfl⟩
+  · exact ⟨241, by norm_num, by omega, 32, by omega, rfl⟩
+  · exact ⟨293, by norm_num, by omega, 9, by omega, rfl⟩
+  · exact ⟨307, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨307, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨311, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨313, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨313, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨317, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨317, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨307, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨317, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨313, by norm_num, by omega, 9, by omega, rfl⟩
+  · exact ⟨313, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨317, by norm_num, by omega, 9, by omega, rfl⟩
+  · exact ⟨331, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨331, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨29, by norm_num, by omega, 289, by omega, rfl⟩
+  · exact ⟨337, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨337, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨311, by norm_num, by omega, 16, by omega, rfl⟩
+  · exact ⟨337, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨331, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨347, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨349, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨349, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨353, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨353, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨163, by norm_num, by omega, 72, by omega, rfl⟩
+  · exact ⟨359, by norm_num, by omega, 1, by omega, rfl⟩
 
 private lemma part4 (n : ℕ) (h1 : 181 ≤ n) (h2 : n ≤ 240) : ∃ p : ℕ, p.Prime ∧ p < 2 * n ∧ ∃ k : ℕ, 0 < k ∧ 2 * n - p = ∑ d ∈ k.divisors, d := by
   interval_cases n
-  · exact ⟨359, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨349, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨359, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨367, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨367, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨359, by norm_num, by omega, 9, by omega, by decide⟩
-  · exact ⟨373, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨373, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨347, by norm_num, by omega, 16, by omega, by decide⟩
-  · exact ⟨379, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨379, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨383, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨383, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨373, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨389, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨389, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨379, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨389, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨397, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨397, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨401, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨401, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨367, by norm_num, by omega, 18, by omega, by decide⟩
-  · exact ⟨401, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨409, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨409, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨401, by norm_num, by omega, 9, by omega, by decide⟩
-  · exact ⟨409, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨379, by norm_num, by omega, 18, by omega, by decide⟩
-  · exact ⟨419, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨421, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨421, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨419, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨421, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨373, by norm_num, by omega, 49, by omega, by decide⟩
-  · exact ⟨431, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨433, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨433, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨431, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨439, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨439, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨443, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨443, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨433, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨449, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨449, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨439, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨449, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨457, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨457, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨461, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨463, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨463, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨467, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨467, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨457, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨467, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨463, by norm_num, by omega, 9, by omega, by decide⟩
-  · exact ⟨463, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨479, by norm_num, by omega, 1, by omega, by decide⟩
+  · exact ⟨359, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨349, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨359, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨367, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨367, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨359, by norm_num, by omega, 9, by omega, rfl⟩
+  · exact ⟨373, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨373, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨347, by norm_num, by omega, 16, by omega, rfl⟩
+  · exact ⟨379, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨379, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨383, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨383, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨373, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨389, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨389, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨379, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨389, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨397, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨397, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨401, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨401, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨367, by norm_num, by omega, 18, by omega, rfl⟩
+  · exact ⟨401, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨409, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨409, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨401, by norm_num, by omega, 9, by omega, rfl⟩
+  · exact ⟨409, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨379, by norm_num, by omega, 18, by omega, rfl⟩
+  · exact ⟨419, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨421, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨421, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨419, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨421, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨373, by norm_num, by omega, 49, by omega, rfl⟩
+  · exact ⟨431, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨433, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨433, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨431, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨439, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨439, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨443, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨443, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨433, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨449, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨449, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨439, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨449, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨457, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨457, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨461, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨463, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨463, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨467, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨467, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨457, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨467, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨463, by norm_num, by omega, 9, by omega, rfl⟩
+  · exact ⟨463, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨479, by norm_num, by omega, 1, by omega, rfl⟩
 
 private lemma part5 (n : ℕ) (h1 : 241 ≤ n) (h2 : n ≤ 300) : ∃ p : ℕ, p.Prime ∧ p < 2 * n ∧ ∃ k : ℕ, 0 < k ∧ 2 * n - p = ∑ d ∈ k.divisors, d := by
   interval_cases n
-  · exact ⟨479, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨421, by norm_num, by omega, 32, by omega, by decide⟩
-  · exact ⟨479, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨487, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨487, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨491, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨491, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨457, by norm_num, by omega, 18, by omega, by decide⟩
-  · exact ⟨491, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨499, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨499, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨503, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨503, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨337, by norm_num, by omega, 98, by omega, by decide⟩
-  · exact ⟨509, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨509, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨499, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨509, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨503, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨463, by norm_num, by omega, 49, by omega, by decide⟩
-  · exact ⟨521, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨523, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨523, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨521, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨523, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨439, by norm_num, by omega, 50, by omega, by decide⟩
-  · exact ⟨521, by norm_num, by omega, 9, by omega, by decide⟩
-  · exact ⟨523, by norm_num, by omega, 9, by omega, by decide⟩
-  · exact ⟨523, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨509, by norm_num, by omega, 16, by omega, by decide⟩
-  · exact ⟨541, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨541, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨419, by norm_num, by omega, 64, by omega, by decide⟩
-  · exact ⟨547, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨547, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨521, by norm_num, by omega, 16, by omega, by decide⟩
-  · exact ⟨547, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨541, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨557, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨557, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨547, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨563, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨563, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨397, by norm_num, by omega, 98, by omega, by decide⟩
-  · exact ⟨569, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨571, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨571, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨569, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨577, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨577, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨569, by norm_num, by omega, 9, by omega, by decide⟩
-  · exact ⟨577, by norm_num, by omega, 4, by omega, by decide⟩
-  · exact ⟨571, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨587, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨587, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨577, by norm_num, by omega, 8, by omega, by decide⟩
-  · exact ⟨593, by norm_num, by omega, 1, by omega, by decide⟩
-  · exact ⟨593, by norm_num, by omega, 2, by omega, by decide⟩
-  · exact ⟨541, by norm_num, by omega, 49, by omega, by decide⟩
-  · exact ⟨599, by norm_num, by omega, 1, by omega, by decide⟩
+  · exact ⟨479, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨421, by norm_num, by omega, 32, by omega, rfl⟩
+  · exact ⟨479, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨487, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨487, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨491, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨491, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨457, by norm_num, by omega, 18, by omega, rfl⟩
+  · exact ⟨491, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨499, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨499, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨503, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨503, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨337, by norm_num, by omega, 98, by omega, rfl⟩
+  · exact ⟨509, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨509, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨499, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨509, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨503, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨463, by norm_num, by omega, 49, by omega, rfl⟩
+  · exact ⟨521, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨523, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨523, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨521, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨523, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨439, by norm_num, by omega, 50, by omega, rfl⟩
+  · exact ⟨521, by norm_num, by omega, 9, by omega, rfl⟩
+  · exact ⟨523, by norm_num, by omega, 9, by omega, rfl⟩
+  · exact ⟨523, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨509, by norm_num, by omega, 16, by omega, rfl⟩
+  · exact ⟨541, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨541, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨419, by norm_num, by omega, 64, by omega, rfl⟩
+  · exact ⟨547, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨547, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨521, by norm_num, by omega, 16, by omega, rfl⟩
+  · exact ⟨547, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨541, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨557, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨557, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨547, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨563, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨563, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨397, by norm_num, by omega, 98, by omega, rfl⟩
+  · exact ⟨569, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨571, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨571, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨569, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨577, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨577, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨569, by norm_num, by omega, 9, by omega, rfl⟩
+  · exact ⟨577, by norm_num, by omega, 4, by omega, rfl⟩
+  · exact ⟨571, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨587, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨587, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨577, by norm_num, by omega, 8, by omega, rfl⟩
+  · exact ⟨593, by norm_num, by omega, 1, by omega, rfl⟩
+  · exact ⟨593, by norm_num, by omega, 2, by omega, rfl⟩
+  · exact ⟨541, by norm_num, by omega, 49, by omega, rfl⟩
+  · exact ⟨599, by norm_num, by omega, 1, by omega, rfl⟩
 
 theorem OMA.solution : OMA.R_oeis_a233654_R1.H1 := by
   intro n h300 h1
