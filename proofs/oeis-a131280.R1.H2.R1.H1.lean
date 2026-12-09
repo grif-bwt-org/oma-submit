@@ -9,153 +9,153 @@ theorem OMA.solution : OMA.R_oeis_a131280_R1_H2_R1.H1 := by
   unfold OMA.R_oeis_a131280_R1_H2_R1.H1
   intro n h1 h2
   interval_cases n
-  · exact ⟨![1, 2, 3, 4, 7, 0, 0], by decide⟩
-  · exact ⟨![4, 4, 4, 5, 5, 0, 0], by decide⟩
-  · exact ⟨![1, 4, 4, 4, 5, 5, 0], by decide⟩
-  · exact ⟨![2, 2, 6, 6, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 2, 6, 6, 0, 0], by decide⟩
-  · exact ⟨![2, 2, 3, 4, 7, 0, 0], by decide⟩
-  · exact ⟨![3, 3, 3, 3, 7, 0, 0], by decide⟩
-  · exact ⟨![1, 3, 3, 3, 3, 7, 0], by decide⟩
-  · exact ⟨![1, 1, 3, 3, 3, 3, 7], by decide⟩
-  · exact ⟨![2, 2, 2, 6, 6, 0, 0], by decide⟩
-  · exact ⟨![3, 6, 6, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 3, 6, 6, 0, 0, 0], by decide⟩
-  · exact ⟨![3, 3, 4, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 3, 3, 4, 7, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 3, 3, 4, 7, 0], by decide⟩
-  · exact ⟨![5, 7, 0, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 5, 7, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 5, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![4, 4, 7, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 4, 4, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 4, 4, 7, 0, 0], by decide⟩
-  · exact ⟨![2, 5, 7, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 5, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 2, 5, 7, 0, 0], by decide⟩
-  · exact ⟨![2, 4, 4, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 4, 4, 7, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 2, 4, 4, 7, 0], by decide⟩
-  · exact ⟨![2, 2, 5, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 2, 5, 7, 0, 0], by decide⟩
-  · exact ⟨![3, 3, 6, 6, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 3, 3, 6, 6, 0, 0], by decide⟩
-  · exact ⟨![3, 3, 3, 4, 7, 0, 0], by decide⟩
-  · exact ⟨![1, 3, 3, 3, 4, 7, 0], by decide⟩
-  · exact ⟨![2, 2, 2, 5, 7, 0, 0], by decide⟩
-  · exact ⟨![3, 5, 7, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![4, 6, 6, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 4, 6, 6, 0, 0, 0], by decide⟩
-  · exact ⟨![3, 4, 4, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 3, 4, 4, 7, 0, 0], by decide⟩
-  · exact ⟨![5, 5, 5, 5, 0, 0, 0], by decide⟩
-  · exact ⟨![2, 3, 5, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![2, 4, 6, 6, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 4, 6, 6, 0, 0], by decide⟩
-  · exact ⟨![8, 0, 0, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 8, 0, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 8, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 1, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 1, 1, 8, 0, 0], by decide⟩
-  · exact ⟨![3, 3, 3, 6, 6, 0, 0], by decide⟩
-  · exact ⟨![2, 8, 0, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 8, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 2, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 1, 2, 8, 0, 0], by decide⟩
-  · exact ⟨![3, 3, 5, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![3, 4, 6, 6, 0, 0, 0], by decide⟩
-  · exact ⟨![2, 2, 8, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 2, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 2, 2, 8, 0, 0], by decide⟩
-  · exact ⟨![3, 5, 5, 5, 5, 0, 0], by decide⟩
-  · exact ⟨![4, 5, 7, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 4, 5, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![2, 2, 2, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![3, 8, 0, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 3, 8, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 3, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![2, 4, 5, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 4, 5, 7, 0, 0], by decide⟩
-  · exact ⟨![2, 2, 2, 2, 8, 0, 0], by decide⟩
-  · exact ⟨![2, 3, 8, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 3, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 2, 3, 8, 0, 0], by decide⟩
-  · exact ⟨![2, 2, 4, 5, 7, 0, 0], by decide⟩
-  · exact ⟨![3, 3, 3, 5, 7, 0, 0], by decide⟩
-  · exact ⟨![3, 3, 4, 6, 6, 0, 0], by decide⟩
-  · exact ⟨![2, 2, 3, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 2, 3, 8, 0, 0], by decide⟩
-  · exact ⟨![6, 7, 0, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 6, 7, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 6, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![4, 4, 6, 6, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 4, 4, 6, 6, 0, 0], by decide⟩
-  · exact ⟨![3, 3, 8, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![2, 6, 7, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 6, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 2, 6, 7, 0, 0], by decide⟩
-  · exact ⟨![2, 4, 4, 6, 6, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 4, 4, 6, 6, 0], by decide⟩
-  · exact ⟨![4, 8, 0, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 4, 8, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 4, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 1, 4, 8, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 1, 1, 4, 8, 0], by decide⟩
-  · exact ⟨![3, 3, 3, 4, 6, 6, 0], by decide⟩
-  · exact ⟨![2, 4, 8, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 4, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![3, 6, 7, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 3, 6, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 3, 6, 7, 0, 0], by decide⟩
-  · exact ⟨![3, 4, 4, 6, 6, 0, 0], by decide⟩
-  · exact ⟨![2, 2, 4, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![5, 5, 7, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 5, 5, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 5, 5, 7, 0, 0], by decide⟩
-  · exact ⟨![4, 4, 5, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 4, 4, 5, 7, 0, 0], by decide⟩
-  · exact ⟨![2, 2, 2, 4, 8, 0, 0], by decide⟩
-  · exact ⟨![3, 4, 8, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 3, 4, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 3, 4, 8, 0, 0], by decide⟩
-  · exact ⟨![2, 4, 4, 5, 7, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 4, 4, 5, 7, 0], by decide⟩
-  · exact ⟨![2, 2, 2, 2, 4, 8, 0], by decide⟩
-  · exact ⟨![2, 3, 4, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 3, 4, 8, 0, 0], by decide⟩
-  · exact ⟨![3, 3, 6, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 3, 3, 6, 7, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 3, 3, 6, 7, 0], by decide⟩
-  · exact ⟨![3, 3, 4, 4, 6, 6, 0], by decide⟩
-  · exact ⟨![2, 2, 3, 4, 8, 0, 0], by decide⟩
-  · exact ⟨![3, 5, 5, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![4, 6, 7, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 4, 6, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 4, 6, 7, 0, 0], by decide⟩
-  · exact ⟨![4, 4, 4, 6, 6, 0, 0], by decide⟩
-  · exact ⟨![5, 5, 5, 5, 5, 0, 0], by decide⟩
-  · exact ⟨![3, 3, 4, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![2, 4, 6, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 4, 6, 7, 0, 0], by decide⟩
-  · exact ⟨![5, 8, 0, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 5, 8, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 5, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![4, 4, 8, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 4, 4, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 4, 4, 8, 0, 0], by decide⟩
-  · exact ⟨![2, 5, 8, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 5, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 2, 5, 8, 0, 0], by decide⟩
-  · exact ⟨![6, 6, 6, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 6, 6, 6, 0, 0, 0], by decide⟩
-  · exact ⟨![3, 4, 6, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![2, 2, 5, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 2, 2, 5, 8, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 2, 2, 5, 8, 0], by decide⟩
-  · exact ⟨![2, 6, 6, 6, 0, 0, 0], by decide⟩
-  · exact ⟨![4, 5, 5, 7, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 4, 5, 5, 7, 0, 0], by decide⟩
-  · exact ⟨![2, 2, 2, 5, 8, 0, 0], by decide⟩
-  · exact ⟨![3, 5, 8, 0, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 3, 5, 8, 0, 0, 0], by decide⟩
-  · exact ⟨![1, 1, 3, 5, 8, 0, 0], by decide⟩
+  · exact ⟨![1, 2, 3, 4, 7, 0, 0], rfl⟩
+  · exact ⟨![4, 4, 4, 5, 5, 0, 0], rfl⟩
+  · exact ⟨![1, 4, 4, 4, 5, 5, 0], rfl⟩
+  · exact ⟨![2, 2, 6, 6, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 2, 6, 6, 0, 0], rfl⟩
+  · exact ⟨![2, 2, 3, 4, 7, 0, 0], rfl⟩
+  · exact ⟨![3, 3, 3, 3, 7, 0, 0], rfl⟩
+  · exact ⟨![1, 3, 3, 3, 3, 7, 0], rfl⟩
+  · exact ⟨![1, 1, 3, 3, 3, 3, 7], rfl⟩
+  · exact ⟨![2, 2, 2, 6, 6, 0, 0], rfl⟩
+  · exact ⟨![3, 6, 6, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 3, 6, 6, 0, 0, 0], rfl⟩
+  · exact ⟨![3, 3, 4, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 3, 3, 4, 7, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 3, 3, 4, 7, 0], rfl⟩
+  · exact ⟨![5, 7, 0, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 5, 7, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 5, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![4, 4, 7, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 4, 4, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 4, 4, 7, 0, 0], rfl⟩
+  · exact ⟨![2, 5, 7, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 5, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 2, 5, 7, 0, 0], rfl⟩
+  · exact ⟨![2, 4, 4, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 4, 4, 7, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 2, 4, 4, 7, 0], rfl⟩
+  · exact ⟨![2, 2, 5, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 2, 5, 7, 0, 0], rfl⟩
+  · exact ⟨![3, 3, 6, 6, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 3, 3, 6, 6, 0, 0], rfl⟩
+  · exact ⟨![3, 3, 3, 4, 7, 0, 0], rfl⟩
+  · exact ⟨![1, 3, 3, 3, 4, 7, 0], rfl⟩
+  · exact ⟨![2, 2, 2, 5, 7, 0, 0], rfl⟩
+  · exact ⟨![3, 5, 7, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![4, 6, 6, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 4, 6, 6, 0, 0, 0], rfl⟩
+  · exact ⟨![3, 4, 4, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 3, 4, 4, 7, 0, 0], rfl⟩
+  · exact ⟨![5, 5, 5, 5, 0, 0, 0], rfl⟩
+  · exact ⟨![2, 3, 5, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![2, 4, 6, 6, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 4, 6, 6, 0, 0], rfl⟩
+  · exact ⟨![8, 0, 0, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 8, 0, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 8, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 1, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 1, 1, 8, 0, 0], rfl⟩
+  · exact ⟨![3, 3, 3, 6, 6, 0, 0], rfl⟩
+  · exact ⟨![2, 8, 0, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 8, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 2, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 1, 2, 8, 0, 0], rfl⟩
+  · exact ⟨![3, 3, 5, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![3, 4, 6, 6, 0, 0, 0], rfl⟩
+  · exact ⟨![2, 2, 8, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 2, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 2, 2, 8, 0, 0], rfl⟩
+  · exact ⟨![3, 5, 5, 5, 5, 0, 0], rfl⟩
+  · exact ⟨![4, 5, 7, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 4, 5, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![2, 2, 2, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![3, 8, 0, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 3, 8, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 3, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![2, 4, 5, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 4, 5, 7, 0, 0], rfl⟩
+  · exact ⟨![2, 2, 2, 2, 8, 0, 0], rfl⟩
+  · exact ⟨![2, 3, 8, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 3, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 2, 3, 8, 0, 0], rfl⟩
+  · exact ⟨![2, 2, 4, 5, 7, 0, 0], rfl⟩
+  · exact ⟨![3, 3, 3, 5, 7, 0, 0], rfl⟩
+  · exact ⟨![3, 3, 4, 6, 6, 0, 0], rfl⟩
+  · exact ⟨![2, 2, 3, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 2, 3, 8, 0, 0], rfl⟩
+  · exact ⟨![6, 7, 0, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 6, 7, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 6, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![4, 4, 6, 6, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 4, 4, 6, 6, 0, 0], rfl⟩
+  · exact ⟨![3, 3, 8, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![2, 6, 7, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 6, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 2, 6, 7, 0, 0], rfl⟩
+  · exact ⟨![2, 4, 4, 6, 6, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 4, 4, 6, 6, 0], rfl⟩
+  · exact ⟨![4, 8, 0, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 4, 8, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 4, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 1, 4, 8, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 1, 1, 4, 8, 0], rfl⟩
+  · exact ⟨![3, 3, 3, 4, 6, 6, 0], rfl⟩
+  · exact ⟨![2, 4, 8, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 4, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![3, 6, 7, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 3, 6, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 3, 6, 7, 0, 0], rfl⟩
+  · exact ⟨![3, 4, 4, 6, 6, 0, 0], rfl⟩
+  · exact ⟨![2, 2, 4, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![5, 5, 7, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 5, 5, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 5, 5, 7, 0, 0], rfl⟩
+  · exact ⟨![4, 4, 5, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 4, 4, 5, 7, 0, 0], rfl⟩
+  · exact ⟨![2, 2, 2, 4, 8, 0, 0], rfl⟩
+  · exact ⟨![3, 4, 8, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 3, 4, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 3, 4, 8, 0, 0], rfl⟩
+  · exact ⟨![2, 4, 4, 5, 7, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 4, 4, 5, 7, 0], rfl⟩
+  · exact ⟨![2, 2, 2, 2, 4, 8, 0], rfl⟩
+  · exact ⟨![2, 3, 4, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 3, 4, 8, 0, 0], rfl⟩
+  · exact ⟨![3, 3, 6, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 3, 3, 6, 7, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 3, 3, 6, 7, 0], rfl⟩
+  · exact ⟨![3, 3, 4, 4, 6, 6, 0], rfl⟩
+  · exact ⟨![2, 2, 3, 4, 8, 0, 0], rfl⟩
+  · exact ⟨![3, 5, 5, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![4, 6, 7, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 4, 6, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 4, 6, 7, 0, 0], rfl⟩
+  · exact ⟨![4, 4, 4, 6, 6, 0, 0], rfl⟩
+  · exact ⟨![5, 5, 5, 5, 5, 0, 0], rfl⟩
+  · exact ⟨![3, 3, 4, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![2, 4, 6, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 4, 6, 7, 0, 0], rfl⟩
+  · exact ⟨![5, 8, 0, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 5, 8, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 5, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![4, 4, 8, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 4, 4, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 4, 4, 8, 0, 0], rfl⟩
+  · exact ⟨![2, 5, 8, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 5, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 2, 5, 8, 0, 0], rfl⟩
+  · exact ⟨![6, 6, 6, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 6, 6, 6, 0, 0, 0], rfl⟩
+  · exact ⟨![3, 4, 6, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![2, 2, 5, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 2, 2, 5, 8, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 2, 2, 5, 8, 0], rfl⟩
+  · exact ⟨![2, 6, 6, 6, 0, 0, 0], rfl⟩
+  · exact ⟨![4, 5, 5, 7, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 4, 5, 5, 7, 0, 0], rfl⟩
+  · exact ⟨![2, 2, 2, 5, 8, 0, 0], rfl⟩
+  · exact ⟨![3, 5, 8, 0, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 3, 5, 8, 0, 0, 0], rfl⟩
+  · exact ⟨![1, 1, 3, 5, 8, 0, 0], rfl⟩
